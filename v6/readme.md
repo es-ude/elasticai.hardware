@@ -80,33 +80,33 @@ Assumptions: 1 % resistors (E12 values), 12-bit ADC, total noise/offset/INL erro
 
 ### ID table for the FPGA boards
 
-| ID   | R_down          | Nominal code | Window (min … max)   | Target                    |
-|------|-----------------|--------------|----------------------|---------------------------|
-| –    | short to GND    | 0            | 0 … 16 → fault       | None                      |
-| 1    | 1.0 kΩ          | 372          | 350 … 395            | Lattice iCE40UP5K         |
-| 2    | 1.5 kΩ          | 534          | 509 … 560            | CologneChip GateMate M1A1 |
-| 3    | 2.2 kΩ          | 738          | 710 … 767            | CologneChip GateMate M1A2 |
-| 4    | 3.3 kΩ          | 1016         | 985 … 1047           | reserved                  |
-| 5    | 4.7 kΩ          | 1309         | 1275 … 1343          | reserved                  |
-| 6    | 6.8 kΩ          | 1658         | 1622 … 1693          | reserved                  |
-| 7    | 10 kΩ           | 2048         | 2011 … 2084          | AMD Spartan-7 S15         |
-| 8    | 15 kΩ           | 2457         | 2421 … 2493          | AMD Spartan-7 S50         |
-| 9    | 22 kΩ           | 2815         | 2781 … 2849          | AMD Artix-7 100T          |
-| 10   | 33 kΩ           | 3143         | 3112 … 3173          | reserved                  |
-| 11   | 47 kΩ           | 3377         | 3349 … 3404          | reserved                  |
-| 12   | 68 kΩ           | 3570         | 3545 … 3595          | reserved                  |
-| 13   | 100 kΩ          | 3723         | 3700 … 3745          | reserved                  |
-| 14   | 150 kΩ          | 3839         | 3818 … 3860          | reserved                  |
-| –    | open (no board) | ≈ 4095       | > 3900 → no board    | None                      |
+| ID | R_down          | Nominal code | Window (min … max)   | Target                           |
+|----|-----------------|--------------|----------------------|----------------------------------|
+| 0  | short to GND    | 0            | 0 … 16 → fault       | None                             |
+| 1  | 1.0 kΩ          | 372          | 350 … 395            | Lattice iCE40UP5K                |
+| 2  | 1.5 kΩ          | 534          | 509 … 560            | CologneChip GateMate M1A1        |
+| 3  | 2.2 kΩ          | 738          | 710 … 767            | CologneChip GateMate M1A2        |
+| 4  | 3.3 kΩ          | 1016         | 985 … 1047           | reserved                         |
+| 5  | 4.7 kΩ          | 1309         | 1275 … 1343          | reserved                         |
+| 6  | 6.8 kΩ          | 1658         | 1622 … 1693          | reserved                         |
+| 7  | 10 kΩ           | 2048         | 2011 … 2084          | AMD Spartan-7 S15                |
+| 8  | 15 kΩ           | 2457         | 2421 … 2493          | AMD Spartan-7 S50                |
+| 9  | 22 kΩ           | 2815         | 2781 … 2849          | AMD Artix-7 100T                 |
+| 10 | 33 kΩ           | 3143         | 3112 … 3173          | reserved                         |
+| 11 | 47 kΩ           | 3377         | 3349 … 3404          | reserved                         |
+| 12 | 68 kΩ           | 3570         | 3545 … 3595          | reserved                         |
+| 13 | 100 kΩ          | 3723         | 3700 … 3745          | reserved                         |
+| 14 | 150 kΩ          | 3839         | 3818 … 3860          | No FPGA (more App. lines to MCU) |
+| 15 | open (no board) | ≈ 4095       | > 3900 → no board    | None                             |
 
 ### ID table for the application boards
 
-| ID   | R_down          | Nominal code | Window (min … max)   | Target                            |
-|------|-----------------|--------------|----------------------|-----------------------------------|
-| –    | short to GND    | 0            | 0 … 16 → fault       | None                              |
-| 1    | 1.0 kΩ          | 372          | 350 … 395            | Measurement board for Nordic PPK2 |
-| 7    | 10 kΩ           | 2048         | 2011 … 2084          | Real application board            |
-| –    | open (no board) | ≈ 4095       | > 3900 → no board    | None                              |
+| ID | R_down          | Nominal code | Window (min … max)   | Target                            |
+|----|-----------------|--------------|----------------------|-----------------------------------|
+| 0  | short to GND    | 0            | 0 … 16 → fault       | None                              |
+| 1  | 1.0 kΩ          | 372          | 350 … 395            | Measurement board for Nordic PPK2 |
+| 7  | 10 kΩ           | 2048         | 2011 … 2084          | Real application board            |
+| –  | open (no board) | ≈ 4095       | > 3900 → no board    | None                              |
 
 ## Connector of the base board
 
